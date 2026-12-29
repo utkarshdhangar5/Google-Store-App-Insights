@@ -200,9 +200,9 @@ review terms, and sentiment distribution.
 
 Saved figure files include:
 
--   `reports/figures/app_size_distribution.png`
--   `reports/figures/ratings_by_content_rating.png`
--   `reports/figures/app_size_vs_installs.png`
+-   `C:\Users\utkar\Desktop\Jobaaj\google-play-store-app-insights\reports\figures\distribution_of_app_sizes.png`
+-   `C:\Users\utkar\Desktop\Jobaaj\google-play-store-app-insights\reports\figures\ratings_by_content_rating.png`
+-   `C:\Users\utkar\Desktop\Jobaaj\google-play-store-app-insights\reports\figures\app_size_vs_installs.png`
 
 Other charts are available in the relevant notebooks.
 
