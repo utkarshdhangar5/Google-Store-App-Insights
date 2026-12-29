@@ -211,29 +211,6 @@ Saved figure files include:
 
 Other charts are available in the relevant notebooks.
 
-## How to Run
-
-1.  Clone the repository:
-
-    ``` bash
-    git clone https://github.com/utkarshdhangar5/google-play-store-app-insights.git
-    cd google-play-store-app-insights
-    ```
-
-2.  Install the required Python packages in your environment:
-
-    ``` bash
-    pip install pandas numpy matplotlib seaborn scikit-learn jupyter
-    ```
-
-3.  Open the project in VS Code or Jupyter.
-
-4.  Run the notebooks in order, from `01_data_exploration.ipynb` through
-    `05_advanced_level_eda.ipynb`.
-
-The notebooks use relative paths to read the cleaned datasets from
-`data/clean/`. Run the data exploration and cleaning notebooks first if
-the cleaned files are not present.
 
 ## Limitations
 
