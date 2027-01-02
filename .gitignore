@@ -1,23 +1,17 @@
-
-# Python cache files
+# Python
 __pycache__/
 *.py[cod]
 
-# Virtual environment
-venv/
-.venv/
-env/
-
-# Jupyter Notebook checkpoints
+# Jupyter Notebook
 .ipynb_checkpoints/
 
-# VS Code settings
+# Virtual environment
+venv/
+.env/
+
+# VS Code
 .vscode/
 
-# Operating system files
+# System files
 .DS_Store
 Thumbs.db
-
-# Temporary files
-*.log
-*.tmp
